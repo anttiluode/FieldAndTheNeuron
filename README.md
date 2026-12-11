@@ -16,6 +16,10 @@ a real one?
 Labels used below: **known** (published), **deduced** (follows from the known, not tested), **held** / **failed** (put
 to the test in the model here), **open**.
 
+## E6 — The 2D cortical sheet (Sol)
+
+[The field on a 2D sheet: code, 21 runs, results and images](field2d/README.md). Symmetric field coupling and delayed inhibition produce localized and alternating patches and global rhythms, but **no sustained spiral** in the tested conditions. E1–E5 below are unchanged.
+
 ## 1. What is known
 
 **The lock.** The thick-tufted layer 5 pyramidal neuron is a tall tree: soma and basal dendrites deep in layer 5,
