@@ -1,0 +1,266 @@
+{
+ "stuck": {
+  "nothing": [
+   {
+    "before": "AAAAAAAA",
+    "during": "AAAAAAAA",
+    "after": "AAAAAAAAAAAAAAAAAAAAAAAA",
+    "C_share_during": 0.0,
+    "C_share_after": 0.0,
+    "phase_after": "stuck"
+   },
+   {
+    "before": "AAAAAAAA",
+    "during": "AAAAAAAA",
+    "after": "AAAAAAAAAAAAAAAAAAAAAAAA",
+    "C_share_during": 0.0,
+    "C_share_after": 0.0,
+    "phase_after": "stuck"
+   },
+   {
+    "before": "AAAAAAAA",
+    "during": "AAAAAAAA",
+    "after": "AAAAAAAAAAAAAAAAAAAAAAAA",
+    "C_share_during": 0.0,
+    "C_share_after": 0.0,
+    "phase_after": "stuck"
+   }
+  ],
+  "both keys to C": [
+   {
+    "before": "AAAAAAAA",
+    "during": "CCCCCCCC",
+    "after": "CCCCCCCCCCCCCCCCCCCCCCCC",
+    "C_share_during": 1.0,
+    "C_share_after": 1.0,
+    "phase_after": "stuck"
+   },
+   {
+    "before": "AAAAAAAA",
+    "during": "CCCCCCCC",
+    "after": "CCCCCCCCCCCCCCCCCCCCCCCC",
+    "C_share_during": 1.0,
+    "C_share_after": 1.0,
+    "phase_after": "stuck"
+   },
+   {
+    "before": "AAAAAAAA",
+    "during": "CCCCCCCC",
+    "after": "CCCCCCCCCCCCCCCCCCCCCCCC",
+    "C_share_during": 1.0,
+    "C_share_after": 1.0,
+    "phase_after": "stuck"
+   }
+  ],
+  "one key to C (feedforward only)": [
+   {
+    "before": "AAAAAAAA",
+    "during": "AAAAAAAA",
+    "after": "AAAAAAAAAAAAAAAAAAAAAAAA",
+    "C_share_during": 0.0,
+    "C_share_after": 0.0,
+    "phase_after": "stuck"
+   },
+   {
+    "before": "AAAAAAAA",
+    "during": "ACCCCCCC",
+    "after": "CCCCCCCCCCCCCCCCCCCCCCCC",
+    "C_share_during": 0.88,
+    "C_share_after": 1.0,
+    "phase_after": "stuck"
+   },
+   {
+    "before": "AAAAAAAA",
+    "during": "ACCCCCCC",
+    "after": "CCCCCCCCCCCCCCCCCCCCCCCC",
+    "C_share_during": 0.88,
+    "C_share_after": 1.0,
+    "phase_after": "stuck"
+   }
+  ],
+  "attention to C (VIP releases the veto there)": [
+   {
+    "before": "AAAAAAAA",
+    "during": "AAAAAAAA",
+    "after": "AAAAAAAAAAAAAAAAAAAAAAAA",
+    "C_share_during": 0.0,
+    "C_share_after": 0.0,
+    "phase_after": "stuck"
+   },
+   {
+    "before": "AAAAAAAA",
+    "during": "AAAAAAAA",
+    "after": "AAAAAAAAAAAAAAAAAAAAAAAA",
+    "C_share_during": 0.0,
+    "C_share_after": 0.0,
+    "phase_after": "stuck"
+   },
+   {
+    "before": "AAAAAAAA",
+    "during": "AAAAAAAA",
+    "after": "AAAAAAAAAAAAAAAAAAAAAAAA",
+    "C_share_during": 0.0,
+    "C_share_after": 0.0,
+    "phase_after": "stuck"
+   }
+  ],
+  "lower the field (gain x0.3)": [
+   {
+    "before": "AAAAAAAA",
+    "during": "A~.~~...",
+    "after": "~AAAAAAAAAAAAAAAAAAAAAAA",
+    "C_share_during": 0.0,
+    "C_share_after": 0.0,
+    "phase_after": "stuck"
+   },
+   {
+    "before": "AAAAAAAA",
+    "during": "A..~~~~~",
+    "after": "AAAAAAAAAAAAAAAAAAAAAAAA",
+    "C_share_during": 0.0,
+    "C_share_after": 0.0,
+    "phase_after": "stuck"
+   },
+   {
+    "before": "AAAAAAAA",
+    "during": "A~....~~",
+    "after": "BBBBBBBBBBBBBBBBBBBBBBBB",
+    "C_share_during": 0.0,
+    "C_share_after": 0.0,
+    "phase_after": "stuck"
+   }
+  ]
+ },
+ "circling": {
+  "nothing": [
+   {
+    "before": "ABBB~~CC",
+    "during": "C~.DDDD~",
+    "after": "CCC.~DDD~D~DDCCC~.~CDDD~",
+    "C_share_during": 0.12,
+    "C_share_after": 0.29,
+    "phase_after": "circling"
+   },
+   {
+    "before": "BBB~~AAA",
+    "during": "~BBB~~AA",
+    "after": "A..CCCC~.BBBB~~AAABBBB.A",
+    "C_share_during": 0.0,
+    "C_share_after": 0.17,
+    "phase_after": "circling"
+   },
+   {
+    "before": "CC~~DDD~",
+    "during": "~CCC~BBB",
+    "after": "~~CCCAAAA.BBB~~DDD~~BBB.",
+    "C_share_during": 0.38,
+    "C_share_after": 0.12,
+    "phase_after": "circling"
+   }
+  ],
+  "both keys to C": [
+   {
+    "before": "ABBB~~CC",
+    "during": "CC.BBBB~",
+    "after": "AAA~BBB.~ACCC.~DDD~.CCC~",
+    "C_share_during": 0.25,
+    "C_share_after": 0.25,
+    "phase_after": "circling"
+   },
+   {
+    "before": "BBB~~AAA",
+    "during": "CCC~~CCC",
+    "after": "CCCCCCCC~CCCCCCCCC~~CCCC",
+    "C_share_during": 0.75,
+    "C_share_after": 0.88,
+    "phase_after": "stuck"
+   },
+   {
+    "before": "CC~~DDD~",
+    "during": "CC~~AAA~",
+    "after": "BBBB.AAA.~BBB.CCC~~BBB.D",
+    "C_share_during": 0.25,
+    "C_share_after": 0.12,
+    "phase_after": "circling"
+   }
+  ],
+  "one key to C (feedforward only)": [
+   {
+    "before": "ABBB~~CC",
+    "during": "C~.BBBB~",
+    "after": "CCC~~DDD~~~DDDD~DDDD~CCC",
+    "C_share_during": 0.12,
+    "C_share_after": 0.25,
+    "phase_after": "stuck"
+   },
+   {
+    "before": "BBB~~AAA",
+    "during": "CCC~.AA~",
+    "after": "~BBB..CCC~~DDD.~CCC~~AAA",
+    "C_share_during": 0.38,
+    "C_share_after": 0.25,
+    "phase_after": "circling"
+   },
+   {
+    "before": "CC~~DDD~",
+    "during": "CC~~AAA~",
+    "after": "~DDD~.~CCC~BBBBBBBBBBBBB",
+    "C_share_during": 0.25,
+    "C_share_after": 0.12,
+    "phase_after": "stuck"
+   }
+  ],
+  "attention to C (VIP releases the veto there)": [
+   {
+    "before": "ABBB~~CC",
+    "during": "CCCCCCCC",
+    "after": ".~DDD~~CCC~DDDD.~AAA~BBB",
+    "C_share_during": 1.0,
+    "C_share_after": 0.12,
+    "phase_after": "circling"
+   },
+   {
+    "before": "BBB~~AAA",
+    "during": "~BBB~~AA",
+    "after": "A..CCCC~.BBBB~~AAABBBB.A",
+    "C_share_during": 0.0,
+    "C_share_after": 0.17,
+    "phase_after": "circling"
+   },
+   {
+    "before": "CC~~DDD~",
+    "during": "~CCCCCCC",
+    "after": ".AAAA.CCC~.BBBB~.AAA~~DD",
+    "C_share_during": 0.88,
+    "C_share_after": 0.12,
+    "phase_after": "circling"
+   }
+  ],
+  "lower the field (gain x0.3)": [
+   {
+    "before": "ABBB~~CC",
+    "during": "~..~~.~.",
+    "after": "~AAABBB~~~DDD~.CCCC.AAAB",
+    "C_share_during": 0.0,
+    "C_share_after": 0.17,
+    "phase_after": "circling"
+   },
+   {
+    "before": "BBB~~AAA",
+    "during": ".~..~~~~",
+    "after": "AAABBB~~CCC~~DDD~AAABBB~",
+    "C_share_during": 0.0,
+    "C_share_after": 0.12,
+    "phase_after": "circling"
+   },
+   {
+    "before": "CC~~DDD~",
+    "during": ".~~~~~.~",
+    "after": "BBB~~DDD~CCCC.DDD~CCC~BB",
+    "C_share_during": 0.0,
+    "C_share_after": 0.29,
+    "phase_after": "circling"
+   }
+  ]
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "5a_veto_on_held_group": {
+  "A_bursts_held": 6.893,
+  "A_bursts_vetoed": 0.0,
+  "A_bursts_after": 0.0,
+  "A_tilt_held": 1.044,
+  "A_tilt_vetoed": -0.298
+ },
+ "5b_applied_field": {
+  "veto0.0_E-0.3": {
+   "veto": 0.0,
+   "E": -0.3,
+   "spikes_hz": 10.47,
+   "bursts_hz": 0.0
+  },
+  "veto0.0_E-0.15": {
+   "veto": 0.0,
+   "E": -0.15,
+   "spikes_hz": 9.55,
+   "bursts_hz": 0.051
+  },
+  "veto0.0_E0.0": {
+   "veto": 0.0,
+   "E": 0.0,
+   "spikes_hz": 9.7,
+   "bursts_hz": 0.781
+  },
+  "veto0.0_E0.15": {
+   "veto": 0.0,
+   "E": 0.15,
+   "spikes_hz": 12.21,
+   "bursts_hz": 3.079
+  },
+  "veto0.0_E0.3": {
+   "veto": 0.0,
+   "E": 0.3,
+   "spikes_hz": 12.95,
+   "bursts_hz": 4.082
+  },
+  "veto1.5_E-0.3": {
+   "veto": 1.5,
+   "E": -0.3,
+   "spikes_hz": 8.76,
+   "bursts_hz": 0.0
+  },
+  "veto1.5_E-0.15": {
+   "veto": 1.5,
+   "E": -0.15,
+   "spikes_hz": 7.01,
+   "bursts_hz": 0.0
+  },
+  "veto1.5_E0.0": {
+   "veto": 1.5,
+   "E": 0.0,
+   "spikes_hz": 5.45,
+   "bursts_hz": 0.0
+  },
+  "veto1.5_E0.15": {
+   "veto": 1.5,
+   "E": 0.15,
+   "spikes_hz": 4.11,
+   "bursts_hz": 0.0
+  },
+  "veto1.5_E0.3": {
+   "veto": 1.5,
+   "E": 0.3,
+   "spikes_hz": 2.94,
+   "bursts_hz": 0.0
+  }
+ }
+}

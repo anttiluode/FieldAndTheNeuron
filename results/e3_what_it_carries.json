@@ -1,0 +1,92 @@
+{
+ "clustered_K2": {
+  "bursts_after": [
+   4.65,
+   2.78,
+   0.08,
+   0.0
+  ],
+  "cued_minus_others": 3.69
+ },
+ "clustered_K3": {
+  "bursts_after": [
+   6.56,
+   1.14,
+   0.0,
+   0.01
+  ],
+  "cued_minus_others": 6.17
+ },
+ "clustered_K4": {
+  "bursts_after": [
+   6.55,
+   0.18,
+   0.01,
+   0.01
+  ],
+  "cued_minus_others": 6.49
+ },
+ "clustered_K8": {
+  "bursts_after": [
+   6.75,
+   0.06,
+   0.01,
+   0.0
+  ],
+  "cued_minus_others": 6.72
+ },
+ "clustered_K16": {
+  "bursts_after": [
+   5.99,
+   1.36,
+   3.51,
+   0.0
+  ],
+  "cued_minus_others": 4.37
+ },
+ "scattered_K2": {
+  "bursts_after": [
+   2.13,
+   2.37,
+   2.05,
+   2.12
+  ],
+  "cued_minus_others": -0.05
+ },
+ "scattered_K3": {
+  "bursts_after": [
+   2.09,
+   1.99,
+   1.99,
+   2.1
+  ],
+  "cued_minus_others": 0.07
+ },
+ "scattered_K4": {
+  "bursts_after": [
+   2.26,
+   2.2,
+   2.26,
+   2.57
+  ],
+  "cued_minus_others": -0.09
+ },
+ "scattered_K8": {
+  "bursts_after": [
+   2.18,
+   2.19,
+   2.14,
+   2.43
+  ],
+  "cued_minus_others": -0.07
+ },
+ "scattered_K16": {
+  "bursts_after": [
+   2.55,
+   2.09,
+   2.38,
+   2.1
+  ],
+  "cued_minus_others": 0.36
+ }
+}

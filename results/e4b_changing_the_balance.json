@@ -1,0 +1,53 @@
+{
+ "raise the veto to 2 (and keep it)": [
+  {
+   "before": "stuck",
+   "after": "stuck",
+   "seq": "AAAA~~BBBBBB~BBB~BBBBBBBBBBBBBBB"
+  },
+  {
+   "before": "stuck",
+   "after": "circling",
+   "seq": "AAAA.BBB~AAA~.BBB~~CCCC~AAA~.~BB"
+  },
+  {
+   "before": "stuck",
+   "after": "circling",
+   "seq": "AAAA.CCCC.~BBB~~DDD~.~CAAA~BBBB."
+  }
+ ],
+ "lower the field to 4 (and keep it)": [
+  {
+   "before": "stuck",
+   "after": "silent",
+   "seq": "AAAAA~.~~.~..~~~~.~.~~~~~~....~."
+  },
+  {
+   "before": "stuck",
+   "after": "silent",
+   "seq": "AAAAA..~~~~~~~~~~~A~~~~~D~~~AA~~"
+  },
+  {
+   "before": "stuck",
+   "after": "silent",
+   "seq": "AAAAA~....~~~~~~~.~~~.~~~~AAA~~~"
+  }
+ ],
+ "lower the field to 8 (and keep it)": [
+  {
+   "before": "stuck",
+   "after": "stuck",
+   "seq": "AAAAAAAABABAAAAAAAAAAAAAAABABAAA"
+  },
+  {
+   "before": "stuck",
+   "after": "stuck",
+   "seq": "AAAAAAAABABBBBBBBBBBBBBBBBBBBBBB"
+  },
+  {
+   "before": "stuck",
+   "after": "stuck",
+   "seq": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+  }
+ ]
+}
